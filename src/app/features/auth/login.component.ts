@@ -11,7 +11,7 @@ import { AuthService } from "../../core/auth/auth.service";
     <section class="page-shell">
       <div class="card" style="max-width:420px;margin:40px auto;">
         <h1>Login</h1>
-        <p>Use admin or user credentials from assets/users.json.</p>
+        <p>Use admin or user credentials from readme.md</p>
         <form
           [formGroup]="form"
           (ngSubmit)="submit()"
