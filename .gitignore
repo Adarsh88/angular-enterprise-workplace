@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Angular
+.angular/
+dist/
+
+# Build outputs
+out-tsc/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+
+# Cache
+.cache/
+.eslintcache
+
+# Coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# Package manager
+.pnpm-store/
+.npm/
+
+# Angular generated
+.angular/cache

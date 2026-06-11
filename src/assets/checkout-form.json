@@ -1,0 +1,12 @@
+{
+  "fields": [
+    { "key": "fullName", "type": "text", "label": "Full name", "validators": ["required", { "minLength": 3 }] },
+    { "key": "phone", "type": "text", "label": "Phone", "validators": ["required"] },
+    { "key": "address", "type": "textarea", "label": "Address", "validators": ["required"] },
+    { "key": "city", "type": "text", "label": "City", "validators": ["required"] },
+    { "key": "postalCode", "type": "text", "label": "Postal code", "validators": ["required"] },
+    { "key": "country", "type": "text", "label": "Country", "validators": ["required"] },
+    { "key": "billingSameAsDelivery", "type": "checkbox", "label": "Billing address same as delivery" },
+    { "key": "billingAddress", "type": "textarea", "label": "Billing address", "visibleWhen": { "field": "billingSameAsDelivery", "equals": false } }
+  ]
+}
